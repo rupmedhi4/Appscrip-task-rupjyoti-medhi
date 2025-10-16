@@ -1,0 +1,24 @@
+
+.footer-container {
+  background-color: black;
+  color: white;
+  padding-top: 40px;
+  padding-bottom: 16px;
+  font-family: 'Inter', sans-serif;
+}
+
+.footer-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.copyright-section {
+  text-align: center;
+  padding-top: 16px;
+}
+
+.copyright-text {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}

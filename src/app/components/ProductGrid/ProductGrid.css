@@ -1,0 +1,43 @@
+.product-grid-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr; /* Filter + Products */
+  gap: 1.5rem;
+  margin-top: 2rem;
+  transition: all 0.3s ease;
+  overflow-x: hidden;
+  
+}
+
+.product-grid-layout.hide-filter {
+  grid-template-columns: 1fr; /* Only product section */
+}
+
+
+
+.products-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 50px;
+  width: 100%;
+  max-width: calc(4 * 200px + 3 * 100px); /* Max 4 products per row */
+  margin: 0 auto;
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 1200px) {
+  .products-section {
+    max-width: calc(3 * 200px + 2 * 100px); /* Max 3 products */
+  }
+}
+
+@media (max-width: 900px) {
+  .products-section {
+    max-width: calc(2 * 200px + 100px); /* Max 2 products */
+  }
+}
+
+@media (max-width: 600px) {
+  .products-section {
+    max-width: 100%; /* Single column */
+  }
+}

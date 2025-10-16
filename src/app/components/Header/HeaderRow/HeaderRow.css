@@ -1,0 +1,68 @@
+.header-top-wrapper {
+  width: 100%;
+}
+
+.header-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+
+.left, .logo-middle, .right {
+  display: flex;
+  align-items: center;
+}
+
+.left {
+  gap: 12px;
+}
+
+.logo-icon {
+  font-size: 32px;
+}
+
+.hamburger-icon {
+  font-size: 28px;
+  cursor: pointer;
+  display: none;
+}
+
+.logo-middle {
+  flex: 1;
+  justify-content: center;
+}
+
+.logo-text {
+  font-weight: bold;
+  font-size: 32px;
+}
+
+.right {
+  gap: 20px;
+  align-items: center;
+}
+
+.icon {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.lang {
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.desktop-only {
+  display: inline-flex;
+}
+
+@media (max-width: 768px) {
+  .hamburger-icon {
+    display: block;
+  }
+
+  .right .desktop-only {
+    display: none;
+  }
+}

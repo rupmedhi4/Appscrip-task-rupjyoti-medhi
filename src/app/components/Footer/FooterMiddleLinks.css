@@ -1,0 +1,104 @@
+
+.links-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #374151; 
+}
+
+@media (min-width: 768px) {
+  .links-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2.5rem;
+  }
+}
+
+.link-title {
+  font-weight: 600;
+  color: white;
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.05em;
+}
+
+.link-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.link-item-text {
+  color: #9ca3af;
+  font-size: 0.875rem;
+  text-decoration: none;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.link-item-text:hover {
+  color: white;
+  transform: translateX(2px);
+}
+
+.follow-accepts-col {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .follow-accepts-col {
+    flex-direction: row;
+    gap: 2rem;
+  }
+}
+
+.social-icons-list {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.social-icon {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #9ca3af;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.875rem;
+  color: #9ca3af;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.social-icon:hover {
+  border-color: white;
+  color: white;
+  transform: scale(1.1);
+}
+
+.payment-icons-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.payment-tag {
+  padding: 4px 8px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 4px;
+  text-transform: uppercase;
+  background-color: #1f2937; 
+  color: white;
+  transition: all 0.2s;
+}
+
+.payment-tag:hover {
+  background-color: #374151;
+}

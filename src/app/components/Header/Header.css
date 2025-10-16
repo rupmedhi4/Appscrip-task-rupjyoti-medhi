@@ -1,0 +1,80 @@
+header {
+  width: 100%;
+  font-family: sans-serif;
+}
+
+.top-bar {
+  background-color: black;
+  color: white;
+  padding: 5px 20px;
+}
+
+.top-links span {
+
+  font-size: 12px;
+}
+
+.header-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+.left {
+  flex: 1;
+}
+
+.logo-icon {
+  font-size: 28px;
+}
+
+.logo-middle {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.logo-text {
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.lang {
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.header-bottom-row {
+  padding: 10px 0;
+}
+
+.center-nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.center-nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.center-nav a:hover {
+  color: #ff4081;
+}

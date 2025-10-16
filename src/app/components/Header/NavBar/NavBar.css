@@ -1,0 +1,24 @@
+.center-nav {
+  display: flex;
+  justify-content: center;
+  gap: 45px;
+  border-bottom: 1px solid #E5E5E5;
+  padding-bottom: 28px;
+}
+
+.center-nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+.center-nav a:hover {
+  color: #ff4081;
+}
+
+@media (max-width: 768px) {
+  .mobile-nav {
+    display: none;
+  }
+}
